@@ -48,18 +48,22 @@ export const Footer = () => {
 
             <div className="flex flex-wrap justify-center items-center gap-8 mt-6">
                 <a href="https://www.caffevergnano.com" target="_blank" rel="noopener noreferrer">
-                    <img
-                        src="https://caffevergnano-static.kxscdn.com/wp-content/uploads/2021/04/logo_vergnano.png"
+                    <Image
+                        src="/images/logo-vergnano.png"
                         alt="Caffè Vergnano"
-                        className="h-12 md:h-16 transition-transform hover:scale-110"
+                        width={152}
+                        height={152}
+                        className="h-12 md:h-16 w-auto transition-transform hover:scale-110"
                         loading="lazy"
                     />
                 </a>
                 <a href="https://www.exclusion.it" target="_blank" rel="noopener noreferrer">
-                    <img
-                        src="https://exclusion.it/wp-content/uploads/2017/07/exclusion_logo_bianco.png"
+                    <Image
+                        src="/images/logo-exclusion.png"
                         alt="Exclusion Pet Food"
-                        className="h-12 md:h-16 transition-transform hover:scale-110"
+                        width={244}
+                        height={95}
+                        className="h-12 md:h-16 w-auto transition-transform hover:scale-110"
                         loading="lazy"
                     />
                 </a>
@@ -72,15 +76,6 @@ export const Footer = () => {
             <div className="mt-3 text-sm text-center">
                 <Link href="/privacy">Privacy Policy</Link> | <Link href="/cookie">Cookie Policy</Link>
             </div>
-
-            <button
-                onClick={() => {
-                    localStorage.removeItem("cookie_consent");
-                    location.reload();
-                }}
-                >
-                Modifica consenso cookie
-                </button>
         </footer>
     );
 };

@@ -1,7 +1,7 @@
 .dashboard {
   padding: var(--page-margin);
   padding-top: 100px; // altezza della navbar + un po’ di margine
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-poppins), "Poppins", sans-serif;
   background: var(--background);
   min-height: 100vh;
 

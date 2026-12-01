@@ -1,8 +1,6 @@
 import { GeistSans } from "geist/font/sans";
 // import { Analytics } from "@vercel/analytics/react";
 // import { SpeedInsights } from "@vercel/speed-insights/next"
-import CookieBanner from "@/components/CookieBanner";
-import Script from "next/script";
 import "/styles/global.scss";
 
 // Definizione dei metadati
@@ -84,85 +82,10 @@ export default function RootLayout({ children }: RootLayoutProps) {
         {/* JSON-LD Structured Data */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-        {/* Google Analytics */}
-        {/* <Script async strategy="afterInteractive" src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`} />
-        <Script
-          id="google-analytics"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
-                page_path: window.location.pathname,
-              });
-            `,
-          }}
-        /> */}
-
-        <Script
-          id="ga-consent-loader"
-          strategy="afterInteractive"
-          dangerouslySetInnerHTML={{
-            __html: `
-              function loadAnalytics(){
-                if(window.gaLoaded) return;
-                window.gaLoaded = true;
-
-                const script = document.createElement('script');
-                script.src="https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}";
-                script.async=true;
-                document.head.appendChild(script);
-
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                window.gtag = gtag;
-
-                gtag('js', new Date());
-                gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
-                  anonymize_ip: true
-                });
-              }
-
-              // già accettato
-              if(localStorage.getItem('cookie_consent')==='accepted'){
-                loadAnalytics();
-              }
-
-              // dopo click banner
-              window.addEventListener('cookieAccepted', loadAnalytics);
-            `,
-          }}
-        />
-
-        {/* Per peggiorare il SEO */}
-        {/* <Script id="delayed-google-analytics" strategy="afterInteractive" dangerouslySetInnerHTML={{ 
-          __html: `
-            window.onload = function () {
-              setTimeout(() => {
-                const script = document.createElement("script");
-                script.src = "https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}";
-                script.async = true;
-                document.body.appendChild(script);
-
-                script.onload = function () {
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag(){dataLayer.push(arguments);}
-                  gtag('js', new Date());
-                  gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
-                    page_path: window.location.pathname,
-                  });
-                };
-              }, 5000);
-            };
-          `
-        }}  /> */}
       </head>
       <body className={GeistSans.className} suppressHydrationWarning={true}>
         {children}
 
-        <CookieBanner />
         {/* Vercel Analytics */}
         {/*<Analytics />*/}
 

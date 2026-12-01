@@ -164,3 +164,14 @@
     margin-left: 10px;
     font-weight: normal;
 }
+
+.privacyNote {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  opacity: 0.85;
+  margin: 0.5rem 0 1rem;
+
+  a {
+    text-decoration: underline;
+  }
+}

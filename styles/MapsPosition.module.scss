@@ -53,6 +53,60 @@
   border-radius: 8px;
 }
 
+.mapPlaceholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+
+  p {
+    max-width: 32rem;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: underline;
+  }
+}
+
+.mapButtons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+
+  button,
+  a {
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    border: 2px solid white;
+    background: transparent;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+  }
+
+  button {
+    background: white;
+    color: var(--findus-bg-gradient-1);
+  }
+
+  button:hover,
+  a:hover {
+    opacity: 0.85;
+  }
+}
+
 @media (max-width: $media-tablet) {
   .title {
     font-size: 1.5rem;
@@ -60,5 +114,10 @@
 
   .text {
     font-size: 1rem;
+  }
+
+  .mapContainer {
+    padding-top: 0;
+    height: 320px;
   }
 }

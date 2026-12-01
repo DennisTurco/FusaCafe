@@ -24,44 +24,51 @@ const PrivacyPage = () => (
       I dati personali trattati possono includere:
     </p>
     <ul>
-      <li>Dati forniti volontariamente tramite form di contatto o prenotazione;</li>
-      <li>Numero di telefono o email comunicati dall&apos;utente;</li>
-      <li>Dati tecnici di navigazione raccolti automaticamente.</li>
+      <li>Nome, email, telefono e messaggio inviati tramite il form di contatto;</li>
+      <li>Dati tecnici di navigazione (ad es. indirizzo IP) registrati automaticamente dal server che ospita il sito.</li>
     </ul>
 
     <h2>Finalità del trattamento</h2>
     <ul>
       <li>Rispondere alle richieste degli utenti;</li>
       <li>Gestire comunicazioni e prenotazioni;</li>
-      <li>Analisi statistiche anonime sull’utilizzo del sito;</li>
       <li>Garantire sicurezza e corretto funzionamento del sito web.</li>
     </ul>
 
     <h2>Base giuridica</h2>
     <p>
-      Il trattamento dei dati si basa sul consenso dell&apos;utente,
-      sull&apos;esecuzione di richieste precontrattuali e sugli obblighi
-      legali previsti dalla normativa vigente (art. 6 GDPR).
+      Il trattamento si basa sulla richiesta dell&apos;utente (art. 6.1.b GDPR),
+      sugli obblighi di legge (art. 6.1.c) e sul legittimo interesse a garantire
+      la sicurezza del sito (art. 6.1.f). Il conferimento dei dati nel form è
+      facoltativo, ma senza di essi non è possibile rispondere alla richiesta.
     </p>
 
-    <h2>Google Analytics</h2>
+    <h2>Fornitori di servizi</h2>
     <p>
-      Il sito utilizza Google Analytics, servizio di analisi web fornito da
-      Google LLC, per raccogliere informazioni statistiche anonime
-      sull&apos;utilizzo del sito. Il servizio viene attivato esclusivamente
-      previo consenso dell&apos;utente tramite il banner cookie.
+      Per il funzionamento del sito ci avvaliamo dei seguenti fornitori, che
+      trattano i dati per nostro conto come responsabili del trattamento:
     </p>
+    <ul>
+      <li><strong>Vercel Inc.</strong> – hosting del sito e log tecnici;</li>
+      <li><strong>Sanity AS</strong> – gestione dei contenuti del sito;</li>
+      <li><strong>Supabase Inc.</strong> – gestione degli ordini al tavolo (senza dati personali dei clienti) e dell&apos;area riservata;</li>
+      <li><strong>EmailJS</strong> e <strong>Google (Gmail)</strong> – invio e ricezione dei messaggi del form di contatto.</li>
+    </ul>
     <p>
-      I dati possono essere trasferiti verso Paesi extra UE (Stati Uniti)
-      nel rispetto delle garanzie previste dal GDPR.
+      Alcuni di questi fornitori possono trasferire dati verso Paesi extra UE
+      (in particolare Stati Uniti), sulla base delle garanzie previste dal GDPR
+      (decisione di adeguatezza EU-US Data Privacy Framework o clausole contrattuali standard).
+      I dati non vengono venduti né ceduti a terzi per finalità di marketing.
     </p>
 
     <h2>Google Maps</h2>
     <p>
-      Il sito integra mappe interattive tramite il servizio Google Maps
-      fornito da Google LLC al fine di mostrare la posizione dell&apos;attività.
-      L&apos;utilizzo di tale servizio può comportare l&apos;installazione
-      di cookie e la raccolta di dati tecnici da parte di terze parti.
+      Il sito permette di visualizzare la posizione dell&apos;attività tramite
+      il servizio Google Maps fornito da Google LLC. La mappa non viene caricata
+      automaticamente: viene mostrata solo se l&apos;utente clicca su
+      &quot;Mostra mappa&quot;. Solo in quel caso Google può installare cookie
+      e raccogliere dati tecnici di navigazione, anche con trasferimento
+      verso Paesi extra UE (Stati Uniti), secondo la propria informativa privacy.
     </p>
 
     <h2>Diritti dell&apos;utente</h2>
@@ -78,23 +85,28 @@ const PrivacyPage = () => (
       Le richieste possono essere inviate al titolare tramite PEC:
       <a href="mailto:eliana.tanzi@pec.it"> eliana.tanzi@pec.it</a>
     </p>
+    <p>
+      L&apos;utente ha inoltre il diritto di proporre reclamo al Garante per la
+      protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener noreferrer">www.garanteprivacy.it</a>).
+    </p>
 
     <h2>Conservazione dei dati</h2>
     <p>
-      I dati personali sono conservati per il tempo strettamente necessario
-      alle finalità per cui sono stati raccolti e comunque nel rispetto degli
-      obblighi di legge.
+      I messaggi ricevuti tramite il form sono conservati per il tempo necessario
+      a gestire la richiesta e comunque non oltre 12 mesi. I log tecnici sono
+      conservati dal fornitore di hosting per un periodo limitato. Restano salvi
+      eventuali obblighi di legge.
     </p>
 
     <h2>Cookie e strumenti di tracciamento</h2>
     <p>
-      Il sito utilizza cookie tecnici e cookie analitici solo previo consenso
-      dell&apos;utente espresso tramite banner cookie. Per maggiori informazioni
+      Il sito non utilizza cookie di profilazione né strumenti di analisi
+      statistica (come Google Analytics). Per maggiori informazioni
       consultare la <Link href="/cookie">Cookie Policy</Link>.
     </p>
 
     <p style={{ marginTop: "2rem", fontSize: "0.9rem" }}>
-      Ultimo aggiornamento: 01/04/2026
+      Ultimo aggiornamento: 01/12/2026
     </p>
   </div>
 );

@@ -6,6 +6,16 @@ import { Navbar } from "../components/NavBar";
 import { Footer } from "../components/Footer";
 import { DashboardSection } from "../components/DashboardSection";
 import { motion } from "framer-motion";
+import { Poppins } from "next/font/google";
+
+// Font scaricato in fase di build e servito dal nostro dominio:
+// nessuna richiesta a Google dai browser dei visitatori (GDPR).
+const poppins = Poppins({
+  subsets: ["latin"],
+  weight: ["400", "700"],
+  variable: "--font-poppins",
+  display: "swap",
+});
 
 const fadeIn = {
   hidden: { opacity: 0, y: 50 },
@@ -36,7 +46,7 @@ export default function Dashboard() {
   }
 
     return (
-        <div className="">
+        <div className={poppins.variable}>
 
             {/* Navbar */}
             <div><Navbar /></div>

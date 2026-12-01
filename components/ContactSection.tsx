@@ -1,5 +1,6 @@
 import { useState } from "react";
 import emailjs from "@emailjs/browser";
+import Link from "next/link";
 import { FaMobileAlt, FaLocationArrow, FaEnvelope } from "react-icons/fa";
 import styles from "../styles/ContactSection.module.scss";
 import styleButton from "../styles/Buttons.module.scss";
@@ -143,6 +144,11 @@ const ContactForm = () => {
                                 required
                             ></textarea>
                         </div>
+
+                        <p className={styles.privacyNote}>
+                            I dati inviati servono solo a rispondere alla tua richiesta.
+                            Dettagli nella <Link href="/privacy">Privacy Policy</Link>.
+                        </p>
 
                         <button type="submit" className={styleButton.submitButton} disabled={formStatus.isSubmitting}>
                             {formStatus.isSubmitting ? "Invio..." : "Invia"}
